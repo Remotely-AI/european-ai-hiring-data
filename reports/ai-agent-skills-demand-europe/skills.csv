@@ -1,0 +1,46 @@
+skill,roles,companies,shareOfNewRoles,previousShare,pointChange
+AI agents,187,52,50.3,40.4,9.9
+Python,139,47,37.4,39.1,-1.7
+LLMs,112,36,30.1,29.8,0.3
+Account management,97,26,26.1,18.3,7.8
+Product marketing,79,32,21.2,19.3,1.9
+SQL,73,29,19.6,13.4,6.2
+AWS,68,26,18.3,17.2,1.1
+GCP,66,24,17.7,15.2,2.5
+Azure,64,22,17.2,13.6,3.6
+Prototyping,64,25,17.2,15.9,1.3
+CI/CD,60,28,16.1,13.6,2.5
+OpenAI,60,10,16.1,10.5,5.6
+Observability,59,27,15.9,18.3,-2.4
+Kubernetes,56,23,15.1,13.4,1.7
+RAG,52,13,14,9.3,4.7
+Claude,51,26,13.7,8.2,5.5
+Model evaluation,50,22,13.4,11.3,2.1
+Pipeline management,47,15,12.6,5.7,6.9
+JavaScript,45,19,12.1,9.8,2.3
+Embeddings,44,16,11.8,5.7,6.1
+Docker,44,19,11.8,9,2.8
+Terraform,40,17,10.8,6.9,3.9
+Negotiation,38,16,10.2,8.7,1.5
+Prompt engineering,38,14,10.2,4.9,5.3
+Enterprise sales,37,15,9.9,9,0.9
+Reliability & SRE,37,19,9.9,8,1.9
+TypeScript,32,16,8.6,6.9,1.7
+Prospecting,32,12,8.6,8,0.6
+PyTorch,30,13,8.1,11.8,-3.7
+MCP,30,16,8.1,5.9,2.2
+Partnerships,30,12,8.1,5.4,2.7
+GPU / CUDA,29,11,7.8,18.3,-10.5
+Java,29,11,7.8,4.1,3.7
+Data privacy,29,11,7.8,2.1,5.7
+Distributed systems,29,12,7.8,7.5,0.3
+MLOps,28,14,7.5,8.2,-0.7
+Spark,27,11,7.3,10.5,-3.2
+Databricks,26,10,7,6.2,0.8
+ETL,25,20,6.7,7.2,-0.5
+Fine-tuning,24,12,6.5,5.9,0.6
+Forward deployed,23,12,6.2,4.6,1.6
+LangChain,23,12,6.2,4.9,1.3
+Vector databases,21,5,5.6,2.8,2.8
+C++,21,8,5.6,9.8,-4.2
+REST APIs,20,7,5.4,5.4,0

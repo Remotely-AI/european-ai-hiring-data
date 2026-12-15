@@ -1,88 +1,87 @@
 company,openRoles,remote,hybrid,mainCategory,url
-n8n,40,39,1,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/n8n/
+n8n,40,40,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/n8n/
 NVIDIA,40,40,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/nvidia/
 OpenAI,40,0,40,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/openai/
-Wayve,40,0,40,AI & ML Engineering,https://remotelyaijobs.com/companies/wayve/
-Harvey,32,5,27,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/harvey/
-Faculty,29,0,29,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/faculty/
+Wayve,39,0,39,AI & ML Engineering,https://remotelyaijobs.com/companies/wayve/
+Harvey,32,4,28,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/harvey/
+Faculty,28,0,28,AI & ML Engineering,https://remotelyaijobs.com/companies/faculty/
 Devoteam,27,2,25,AI & ML Engineering,https://remotelyaijobs.com/companies/devoteam/
-ElevenLabs,25,24,1,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/elevenlabs/
-Bosch,23,0,23,AI & ML Engineering,https://remotelyaijobs.com/companies/bosch/
+Bosch,26,0,26,AI & ML Engineering,https://remotelyaijobs.com/companies/bosch/
+ElevenLabs,23,22,1,AI & ML Engineering,https://remotelyaijobs.com/companies/elevenlabs/
+Celonis,21,0,21,AI & ML Engineering,https://remotelyaijobs.com/companies/celonis/
 Isomorphic Labs,18,0,18,Data Science & Research,https://remotelyaijobs.com/companies/isomorphic-labs/
-Celonis,15,0,15,AI & ML Engineering,https://remotelyaijobs.com/companies/celonis/
-CuspAI,13,0,13,AI & ML Engineering,https://remotelyaijobs.com/companies/cuspai/
-Writer,13,0,13,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/writer/
-Cloudflare,12,2,10,AI & ML Engineering,https://remotelyaijobs.com/companies/cloudflare/
-Nebius,12,12,0,AI & ML Engineering,https://remotelyaijobs.com/companies/nebius/
+CuspAI,14,0,14,AI & ML Engineering,https://remotelyaijobs.com/companies/cuspai/
+Writer,14,0,14,AI & ML Engineering,https://remotelyaijobs.com/companies/writer/
+Cloudflare,13,2,11,AI & ML Engineering,https://remotelyaijobs.com/companies/cloudflare/
+H Company,12,0,12,AI & ML Engineering,https://remotelyaijobs.com/companies/h-company/
+Cohere,11,7,4,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/cohere/
 Doctolib,11,0,11,AI & ML Engineering,https://remotelyaijobs.com/companies/doctolib/
-H Company,11,0,11,AI & ML Engineering,https://remotelyaijobs.com/companies/h-company/
-Parloa,10,4,6,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/parloa/
-Cohere,9,5,4,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/cohere/
+Nebius,11,11,0,AI & ML Engineering,https://remotelyaijobs.com/companies/nebius/
+Parloa,11,4,7,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/parloa/
 Grafana Labs,9,9,0,AI & ML Engineering,https://remotelyaijobs.com/companies/grafana-labs/
-Databricks,8,8,0,AI & ML Engineering,https://remotelyaijobs.com/companies/databricks/
+Databricks,8,7,1,AI & ML Engineering,https://remotelyaijobs.com/companies/databricks/
 MongoDB,8,0,8,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/mongodb/
 Plain Concepts,8,8,0,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/plain-concepts/
 Synthesia,8,2,6,AI Marketing & Content,https://remotelyaijobs.com/companies/synthesia/
-Aleph Alpha,7,0,7,AI & ML Engineering,https://remotelyaijobs.com/companies/aleph-alpha/
-Spotify,7,1,6,AI & ML Engineering,https://remotelyaijobs.com/companies/spotify/
-Sereact,6,2,4,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/sereact/
-Beamery,5,0,5,Data Science & Research,https://remotelyaijobs.com/companies/beamery/
+Sereact,7,2,5,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/sereact/
+Aleph Alpha,6,0,6,AI & ML Engineering,https://remotelyaijobs.com/companies/aleph-alpha/
+Anthropic,5,0,5,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/anthropic/
 Causaly,5,0,5,AI & ML Engineering,https://remotelyaijobs.com/companies/causaly/
-Deepgram,5,5,0,Data Science & Research,https://remotelyaijobs.com/companies/deepgram/
 DeepL,5,0,5,AI & ML Engineering,https://remotelyaijobs.com/companies/deepl/
+Delivery Hero,5,0,5,Data Science & Research,https://remotelyaijobs.com/companies/delivery-hero/
+GetYourGuide,5,0,5,AI & ML Engineering,https://remotelyaijobs.com/companies/getyourguide/
 Multiverse,5,1,4,AI & ML Engineering,https://remotelyaijobs.com/companies/multiverse/
+Snowflake,5,1,4,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/snowflake/
+Beamery,4,0,4,Data Science & Research,https://remotelyaijobs.com/companies/beamery/
 ClickHouse,4,2,2,AI & ML Engineering,https://remotelyaijobs.com/companies/clickhouse/
+Dataiku,4,4,0,AI & ML Engineering,https://remotelyaijobs.com/companies/dataiku/
+Deepgram,4,4,0,Data Science & Research,https://remotelyaijobs.com/companies/deepgram/
 Docplanner,4,2,2,AI & ML Engineering,https://remotelyaijobs.com/companies/docplanner/
 Ekimetrics,4,0,4,AI & ML Engineering,https://remotelyaijobs.com/companies/ekimetrics/
-GetYourGuide,4,0,4,AI & ML Engineering,https://remotelyaijobs.com/companies/getyourguide/
 GoStudent,4,4,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/gostudent/
-Snowflake,4,1,3,AI & ML Engineering,https://remotelyaijobs.com/companies/snowflake/
-Voodoo,4,1,3,AI Product & Design,https://remotelyaijobs.com/companies/voodoo/
-Algolia,3,3,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/algolia/
-Anthropic,3,0,3,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/anthropic/
+Netguru,4,4,0,AI & ML Engineering,https://remotelyaijobs.com/companies/netguru/
+Pigment,4,2,2,AI Marketing & Content,https://remotelyaijobs.com/companies/pigment/
 Baseten,3,0,3,AI & ML Engineering,https://remotelyaijobs.com/companies/baseten/
 Cresta,3,2,1,"Strategy, Governance & Operations",https://remotelyaijobs.com/companies/cresta/
-Delivery Hero,3,0,3,Data Science & Research,https://remotelyaijobs.com/companies/delivery-hero/
 Fireworks AI,3,0,3,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/fireworks-ai/
 GitLab,3,3,0,Data Science & Research,https://remotelyaijobs.com/companies/gitlab/
-ICEYE,3,0,3,AI & ML Engineering,https://remotelyaijobs.com/companies/iceye/
-Kpler,3,0,3,AI & ML Engineering,https://remotelyaijobs.com/companies/kpler/
 LangChain,3,3,0,AI & ML Engineering,https://remotelyaijobs.com/companies/langchain/
 lemlist,3,3,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/lemlist/
-Owkin,3,1,2,Data Science & Research,https://remotelyaijobs.com/companies/owkin/
 PagerDuty,3,0,3,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/pagerduty/
 Perplexity,3,0,3,AI & ML Engineering,https://remotelyaijobs.com/companies/perplexity/
+Pleo,3,2,1,AI & ML Engineering,https://remotelyaijobs.com/companies/pleo/
 Quantexa,3,1,2,AI & ML Engineering,https://remotelyaijobs.com/companies/quantexa/
-Salesforce,3,2,1,AI & ML Engineering,https://remotelyaijobs.com/companies/salesforce/
 Shift Technology,3,1,2,AI & ML Engineering,https://remotelyaijobs.com/companies/shift-technology/
 Supabase,3,3,0,AI & ML Engineering,https://remotelyaijobs.com/companies/supabase/
-AssemblyAI,2,1,1,AI & ML Engineering,https://remotelyaijobs.com/companies/assemblyai/
+Aircall,2,2,0,AI Product & Design,https://remotelyaijobs.com/companies/aircall/
+Algolia,2,2,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/algolia/
+Asana,2,0,2,AI Product & Design,https://remotelyaijobs.com/companies/asana/
 Back Market,2,0,2,Data Science & Research,https://remotelyaijobs.com/companies/back-market/
+Cognition,2,0,2,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/cognition/
 Corti,2,0,2,AI & ML Engineering,https://remotelyaijobs.com/companies/corti/
+Graphcore,2,0,2,AI & ML Engineering,https://remotelyaijobs.com/companies/graphcore/
+ICEYE,2,0,2,AI & ML Engineering,https://remotelyaijobs.com/companies/iceye/
 Intercom,2,0,2,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/intercom/
+Kpler,2,0,2,AI & ML Engineering,https://remotelyaijobs.com/companies/kpler/
 Luma AI,2,1,1,Data Science & Research,https://remotelyaijobs.com/companies/luma-ai/
 Monzo,2,2,0,AI & ML Engineering,https://remotelyaijobs.com/companies/monzo/
 Nabla,2,0,2,AI & ML Engineering,https://remotelyaijobs.com/companies/nabla/
-Netguru,2,2,0,AI & ML Engineering,https://remotelyaijobs.com/companies/netguru/
-Pigment,2,0,2,AI Product & Design,https://remotelyaijobs.com/companies/pigment/
-Pleo,2,1,1,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/pleo/
+Salesforce,2,1,1,AI & ML Engineering,https://remotelyaijobs.com/companies/salesforce/
+Satispay,2,0,2,AI Product & Design,https://remotelyaijobs.com/companies/satispay/
+Voodoo,2,1,1,AI Marketing & Content,https://remotelyaijobs.com/companies/voodoo/
 Adyen,1,1,0,AI & ML Engineering,https://remotelyaijobs.com/companies/adyen/
 Airbus,1,0,1,Data Science & Research,https://remotelyaijobs.com/companies/airbus/
 Alan,1,0,1,AI Product & Design,https://remotelyaijobs.com/companies/alan/
-Asana,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/asana/
-AstraZeneca,1,0,1,Data Science & Research,https://remotelyaijobs.com/companies/astrazeneca/
-Cognition,1,0,1,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/cognition/
-Contentsquare,1,0,1,AI Product & Design,https://remotelyaijobs.com/companies/contentsquare/
+AssemblyAI,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/assemblyai/
+bunq,1,0,1,AI Product & Design,https://remotelyaijobs.com/companies/bunq/
+Contentsquare,1,1,0,AI Product & Design,https://remotelyaijobs.com/companies/contentsquare/
 Datadog,1,1,0,AI & ML Engineering,https://remotelyaijobs.com/companies/datadog/
-Dataiku,1,1,0,AI & ML Engineering,https://remotelyaijobs.com/companies/dataiku/
 Dust,1,0,1,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/dust/
-Elastic,1,1,0,AI Product & Design,https://remotelyaijobs.com/companies/elastic/
-Graphcore,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/graphcore/
 Helsing,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/helsing/
+HP,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/hp/
 Hugging Face,1,1,0,AI & ML Engineering,https://remotelyaijobs.com/companies/hugging-face/
 Mollie,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/mollie/
-Notion,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/notion/
+Owkin,1,0,1,Data Science & Research,https://remotelyaijobs.com/companies/owkin/
 PhotoRoom,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/photoroom/
-Satispay,1,0,1,AI & ML Engineering,https://remotelyaijobs.com/companies/satispay/
 Sprout Social,1,1,0,AI Product & Design,https://remotelyaijobs.com/companies/sprout-social/
 Tenstorrent,1,1,0,"Sales, GTM & Partnerships",https://remotelyaijobs.com/companies/tenstorrent/

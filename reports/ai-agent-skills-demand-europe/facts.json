@@ -1,0 +1,961 @@
+{
+  "generated": "2026-12-08",
+  "window": {
+    "start": "2026-11-11",
+    "end": "2026-12-08",
+    "days": 28
+  },
+  "previousWindow": {
+    "start": "2026-10-14",
+    "end": "2026-11-10"
+  },
+  "dataset": {
+    "description": "Daily scrape of European remote and hybrid AI roles from employer applicant-tracking systems (Ashby, Greenhouse, Lever, Workday, SmartRecruiters and others), main board only, early careers excluded.",
+    "recordStart": "2026-06-30",
+    "analysisStart": "2026-08-01",
+    "scrapeDays": 115,
+    "distinctRolesEverListed": 2999,
+    "distinctCompaniesEverListed": 172
+  },
+  "stock": {
+    "liveRoles": 630,
+    "liveCompanies": 87,
+    "workType": [
+      {
+        "label": "Hybrid",
+        "roles": 421,
+        "share": 66.8,
+        "companies": 65
+      },
+      {
+        "label": "Remote",
+        "roles": 209,
+        "share": 33.2,
+        "companies": 44
+      }
+    ],
+    "category": [
+      {
+        "label": "AI & ML Engineering",
+        "roles": 261,
+        "share": 41.4,
+        "companies": 62
+      },
+      {
+        "label": "Sales, GTM & Partnerships",
+        "roles": 147,
+        "share": 23.3,
+        "companies": 42
+      },
+      {
+        "label": "Strategy, Governance & Operations",
+        "roles": 82,
+        "share": 13,
+        "companies": 25
+      },
+      {
+        "label": "AI Product & Design",
+        "roles": 60,
+        "share": 9.5,
+        "companies": 27
+      },
+      {
+        "label": "Data Science & Research",
+        "roles": 52,
+        "share": 8.3,
+        "companies": 27
+      },
+      {
+        "label": "AI Marketing & Content",
+        "roles": 28,
+        "share": 4.4,
+        "companies": 18
+      }
+    ],
+    "countryEligibility": [
+      {
+        "label": "United Kingdom",
+        "roles": 323,
+        "share": 51.3,
+        "companies": 52
+      },
+      {
+        "label": "Germany",
+        "roles": 187,
+        "share": 29.7,
+        "companies": 35
+      },
+      {
+        "label": "France",
+        "roles": 105,
+        "share": 16.7,
+        "companies": 32
+      },
+      {
+        "label": "Spain",
+        "roles": 80,
+        "share": 12.7,
+        "companies": 21
+      },
+      {
+        "label": "Netherlands",
+        "roles": 76,
+        "share": 12.1,
+        "companies": 18
+      },
+      {
+        "label": "Ireland",
+        "roles": 69,
+        "share": 11,
+        "companies": 12
+      },
+      {
+        "label": "Portugal",
+        "roles": 68,
+        "share": 10.8,
+        "companies": 12
+      },
+      {
+        "label": "Poland",
+        "roles": 58,
+        "share": 9.2,
+        "companies": 13
+      },
+      {
+        "label": "Denmark",
+        "roles": 34,
+        "share": 5.4,
+        "companies": 6
+      },
+      {
+        "label": "Europe",
+        "roles": 31,
+        "share": 4.9,
+        "companies": 9
+      },
+      {
+        "label": "Switzerland",
+        "roles": 22,
+        "share": 3.5,
+        "companies": 10
+      },
+      {
+        "label": "Sweden",
+        "roles": 20,
+        "share": 3.2,
+        "companies": 7
+      }
+    ],
+    "ukOnlyShare": 31,
+    "weeklySeries": [
+      {
+        "date": "2026-09-14",
+        "roles": 559,
+        "companies": 87
+      },
+      {
+        "date": "2026-09-21",
+        "roles": 538,
+        "companies": 86
+      },
+      {
+        "date": "2026-09-28",
+        "roles": 544,
+        "companies": 88
+      },
+      {
+        "date": "2026-10-05",
+        "roles": 538,
+        "companies": 86
+      },
+      {
+        "date": "2026-10-12",
+        "roles": 591,
+        "companies": 94
+      },
+      {
+        "date": "2026-10-19",
+        "roles": 611,
+        "companies": 99
+      },
+      {
+        "date": "2026-10-26",
+        "roles": 629,
+        "companies": 96
+      },
+      {
+        "date": "2026-11-02",
+        "roles": 627,
+        "companies": 93
+      },
+      {
+        "date": "2026-11-09",
+        "roles": 642,
+        "companies": 90
+      },
+      {
+        "date": "2026-11-16",
+        "roles": 636,
+        "companies": 89
+      },
+      {
+        "date": "2026-11-23",
+        "roles": 655,
+        "companies": 88
+      },
+      {
+        "date": "2026-11-30",
+        "roles": 631,
+        "companies": 89
+      },
+      {
+        "date": "2026-12-07",
+        "roles": 628,
+        "companies": 87
+      },
+      {
+        "date": "2026-12-08",
+        "roles": 630,
+        "companies": 87
+      }
+    ]
+  },
+  "flow": {
+    "newRoles": 372,
+    "newRolesPerWeek": 93,
+    "previousNewRoles": 389,
+    "changePct": -4.4,
+    "companiesPosting": 72,
+    "newByCategory": [
+      {
+        "label": "AI & ML Engineering",
+        "roles": 161,
+        "share": 43.3,
+        "companies": 46
+      },
+      {
+        "label": "Sales, GTM & Partnerships",
+        "roles": 92,
+        "share": 24.7,
+        "companies": 25
+      },
+      {
+        "label": "Strategy, Governance & Operations",
+        "roles": 47,
+        "share": 12.6,
+        "companies": 22
+      },
+      {
+        "label": "AI Product & Design",
+        "roles": 37,
+        "share": 9.9,
+        "companies": 16
+      },
+      {
+        "label": "Data Science & Research",
+        "roles": 20,
+        "share": 5.4,
+        "companies": 13
+      }
+    ],
+    "newByWorkType": [
+      {
+        "label": "Hybrid",
+        "roles": 242,
+        "share": 65.1,
+        "companies": 51
+      },
+      {
+        "label": "Remote",
+        "roles": 130,
+        "share": 34.9,
+        "companies": 37
+      }
+    ],
+    "newByCountry": [
+      {
+        "label": "United Kingdom",
+        "roles": 166,
+        "share": 44.6,
+        "companies": 39
+      },
+      {
+        "label": "Germany",
+        "roles": 120,
+        "share": 32.3,
+        "companies": 30
+      },
+      {
+        "label": "Spain",
+        "roles": 58,
+        "share": 15.6,
+        "companies": 14
+      },
+      {
+        "label": "France",
+        "roles": 57,
+        "share": 15.3,
+        "companies": 20
+      },
+      {
+        "label": "Ireland",
+        "roles": 49,
+        "share": 13.2,
+        "companies": 10
+      },
+      {
+        "label": "Portugal",
+        "roles": 45,
+        "share": 12.1,
+        "companies": 8
+      },
+      {
+        "label": "Netherlands",
+        "roles": 34,
+        "share": 9.1,
+        "companies": 10
+      },
+      {
+        "label": "Poland",
+        "roles": 31,
+        "share": 8.3,
+        "companies": 10
+      },
+      {
+        "label": "Sweden",
+        "roles": 25,
+        "share": 6.7,
+        "companies": 7
+      }
+    ],
+    "topCompaniesByNewRoles": [
+      {
+        "company": "n8n",
+        "newRoles": 35
+      },
+      {
+        "company": "OpenAI",
+        "newRoles": 28
+      },
+      {
+        "company": "Celonis",
+        "newRoles": 26
+      },
+      {
+        "company": "Wayve",
+        "newRoles": 21
+      },
+      {
+        "company": "Devoteam",
+        "newRoles": 20
+      },
+      {
+        "company": "Bosch",
+        "newRoles": 16
+      },
+      {
+        "company": "Parloa",
+        "newRoles": 15
+      },
+      {
+        "company": "Faculty",
+        "newRoles": 14
+      },
+      {
+        "company": "NVIDIA",
+        "newRoles": 14
+      },
+      {
+        "company": "Doctolib",
+        "newRoles": 12
+      },
+      {
+        "company": "ElevenLabs",
+        "newRoles": 10
+      },
+      {
+        "company": "Grafana Labs",
+        "newRoles": 9
+      },
+      {
+        "company": "Harvey",
+        "newRoles": 8
+      },
+      {
+        "company": "MongoDB",
+        "newRoles": 8
+      },
+      {
+        "company": "H Company",
+        "newRoles": 7
+      }
+    ],
+    "capNote": "Employers are capped at 40 live roles, so the largest hirers are understated."
+  },
+  "closures": {
+    "closedRoles": 343,
+    "medianDaysListed": 30,
+    "p25DaysListed": 13,
+    "p75DaysListed": 46,
+    "byCategory": [
+      {
+        "label": "AI Product & Design",
+        "closed": 35,
+        "medianDays": 22
+      },
+      {
+        "label": "Sales, GTM & Partnerships",
+        "closed": 86,
+        "medianDays": 29
+      },
+      {
+        "label": "AI & ML Engineering",
+        "closed": 139,
+        "medianDays": 32
+      },
+      {
+        "label": "Strategy, Governance & Operations",
+        "closed": 43,
+        "medianDays": 35
+      },
+      {
+        "label": "Data Science & Research",
+        "closed": 23,
+        "medianDays": 44
+      }
+    ],
+    "byWorkType": [
+      {
+        "label": "Remote",
+        "closed": 140,
+        "medianDays": 26.5
+      },
+      {
+        "label": "Hybrid",
+        "closed": 203,
+        "medianDays": 35
+      }
+    ],
+    "note": "Days listed = first to last day the employer's own board showed the role. A proxy for time to fill, not a measure of it."
+  },
+  "skills": {
+    "momentum": [
+      {
+        "skill": "AI agents",
+        "roles": 187,
+        "companies": 52,
+        "shareOfNewRoles": 50.3,
+        "previousShare": 40.4,
+        "pointChange": 9.9
+      },
+      {
+        "skill": "Python",
+        "roles": 139,
+        "companies": 47,
+        "shareOfNewRoles": 37.4,
+        "previousShare": 39.1,
+        "pointChange": -1.7
+      },
+      {
+        "skill": "LLMs",
+        "roles": 112,
+        "companies": 36,
+        "shareOfNewRoles": 30.1,
+        "previousShare": 29.8,
+        "pointChange": 0.3
+      },
+      {
+        "skill": "Account management",
+        "roles": 97,
+        "companies": 26,
+        "shareOfNewRoles": 26.1,
+        "previousShare": 18.3,
+        "pointChange": 7.8
+      },
+      {
+        "skill": "Product marketing",
+        "roles": 79,
+        "companies": 32,
+        "shareOfNewRoles": 21.2,
+        "previousShare": 19.3,
+        "pointChange": 1.9
+      },
+      {
+        "skill": "SQL",
+        "roles": 73,
+        "companies": 29,
+        "shareOfNewRoles": 19.6,
+        "previousShare": 13.4,
+        "pointChange": 6.2
+      },
+      {
+        "skill": "AWS",
+        "roles": 68,
+        "companies": 26,
+        "shareOfNewRoles": 18.3,
+        "previousShare": 17.2,
+        "pointChange": 1.1
+      },
+      {
+        "skill": "GCP",
+        "roles": 66,
+        "companies": 24,
+        "shareOfNewRoles": 17.7,
+        "previousShare": 15.2,
+        "pointChange": 2.5
+      },
+      {
+        "skill": "Azure",
+        "roles": 64,
+        "companies": 22,
+        "shareOfNewRoles": 17.2,
+        "previousShare": 13.6,
+        "pointChange": 3.6
+      },
+      {
+        "skill": "Prototyping",
+        "roles": 64,
+        "companies": 25,
+        "shareOfNewRoles": 17.2,
+        "previousShare": 15.9,
+        "pointChange": 1.3
+      },
+      {
+        "skill": "CI/CD",
+        "roles": 60,
+        "companies": 28,
+        "shareOfNewRoles": 16.1,
+        "previousShare": 13.6,
+        "pointChange": 2.5
+      },
+      {
+        "skill": "OpenAI",
+        "roles": 60,
+        "companies": 10,
+        "shareOfNewRoles": 16.1,
+        "previousShare": 10.5,
+        "pointChange": 5.6
+      },
+      {
+        "skill": "Observability",
+        "roles": 59,
+        "companies": 27,
+        "shareOfNewRoles": 15.9,
+        "previousShare": 18.3,
+        "pointChange": -2.4
+      },
+      {
+        "skill": "Kubernetes",
+        "roles": 56,
+        "companies": 23,
+        "shareOfNewRoles": 15.1,
+        "previousShare": 13.4,
+        "pointChange": 1.7
+      },
+      {
+        "skill": "RAG",
+        "roles": 52,
+        "companies": 13,
+        "shareOfNewRoles": 14,
+        "previousShare": 9.3,
+        "pointChange": 4.7
+      },
+      {
+        "skill": "Claude",
+        "roles": 51,
+        "companies": 26,
+        "shareOfNewRoles": 13.7,
+        "previousShare": 8.2,
+        "pointChange": 5.5
+      },
+      {
+        "skill": "Model evaluation",
+        "roles": 50,
+        "companies": 22,
+        "shareOfNewRoles": 13.4,
+        "previousShare": 11.3,
+        "pointChange": 2.1
+      },
+      {
+        "skill": "Pipeline management",
+        "roles": 47,
+        "companies": 15,
+        "shareOfNewRoles": 12.6,
+        "previousShare": 5.7,
+        "pointChange": 6.9
+      },
+      {
+        "skill": "JavaScript",
+        "roles": 45,
+        "companies": 19,
+        "shareOfNewRoles": 12.1,
+        "previousShare": 9.8,
+        "pointChange": 2.3
+      },
+      {
+        "skill": "Embeddings",
+        "roles": 44,
+        "companies": 16,
+        "shareOfNewRoles": 11.8,
+        "previousShare": 5.7,
+        "pointChange": 6.1
+      },
+      {
+        "skill": "Docker",
+        "roles": 44,
+        "companies": 19,
+        "shareOfNewRoles": 11.8,
+        "previousShare": 9,
+        "pointChange": 2.8
+      },
+      {
+        "skill": "Terraform",
+        "roles": 40,
+        "companies": 17,
+        "shareOfNewRoles": 10.8,
+        "previousShare": 6.9,
+        "pointChange": 3.9
+      },
+      {
+        "skill": "Negotiation",
+        "roles": 38,
+        "companies": 16,
+        "shareOfNewRoles": 10.2,
+        "previousShare": 8.7,
+        "pointChange": 1.5
+      },
+      {
+        "skill": "Prompt engineering",
+        "roles": 38,
+        "companies": 14,
+        "shareOfNewRoles": 10.2,
+        "previousShare": 4.9,
+        "pointChange": 5.3
+      },
+      {
+        "skill": "Enterprise sales",
+        "roles": 37,
+        "companies": 15,
+        "shareOfNewRoles": 9.9,
+        "previousShare": 9,
+        "pointChange": 0.9
+      },
+      {
+        "skill": "Reliability & SRE",
+        "roles": 37,
+        "companies": 19,
+        "shareOfNewRoles": 9.9,
+        "previousShare": 8,
+        "pointChange": 1.9
+      },
+      {
+        "skill": "TypeScript",
+        "roles": 32,
+        "companies": 16,
+        "shareOfNewRoles": 8.6,
+        "previousShare": 6.9,
+        "pointChange": 1.7
+      },
+      {
+        "skill": "Prospecting",
+        "roles": 32,
+        "companies": 12,
+        "shareOfNewRoles": 8.6,
+        "previousShare": 8,
+        "pointChange": 0.6
+      },
+      {
+        "skill": "PyTorch",
+        "roles": 30,
+        "companies": 13,
+        "shareOfNewRoles": 8.1,
+        "previousShare": 11.8,
+        "pointChange": -3.7
+      },
+      {
+        "skill": "MCP",
+        "roles": 30,
+        "companies": 16,
+        "shareOfNewRoles": 8.1,
+        "previousShare": 5.9,
+        "pointChange": 2.2
+      },
+      {
+        "skill": "Partnerships",
+        "roles": 30,
+        "companies": 12,
+        "shareOfNewRoles": 8.1,
+        "previousShare": 5.4,
+        "pointChange": 2.7
+      },
+      {
+        "skill": "GPU / CUDA",
+        "roles": 29,
+        "companies": 11,
+        "shareOfNewRoles": 7.8,
+        "previousShare": 18.3,
+        "pointChange": -10.5
+      },
+      {
+        "skill": "Java",
+        "roles": 29,
+        "companies": 11,
+        "shareOfNewRoles": 7.8,
+        "previousShare": 4.1,
+        "pointChange": 3.7
+      },
+      {
+        "skill": "Data privacy",
+        "roles": 29,
+        "companies": 11,
+        "shareOfNewRoles": 7.8,
+        "previousShare": 2.1,
+        "pointChange": 5.7
+      },
+      {
+        "skill": "Distributed systems",
+        "roles": 29,
+        "companies": 12,
+        "shareOfNewRoles": 7.8,
+        "previousShare": 7.5,
+        "pointChange": 0.3
+      },
+      {
+        "skill": "MLOps",
+        "roles": 28,
+        "companies": 14,
+        "shareOfNewRoles": 7.5,
+        "previousShare": 8.2,
+        "pointChange": -0.7
+      },
+      {
+        "skill": "Spark",
+        "roles": 27,
+        "companies": 11,
+        "shareOfNewRoles": 7.3,
+        "previousShare": 10.5,
+        "pointChange": -3.2
+      },
+      {
+        "skill": "Databricks",
+        "roles": 26,
+        "companies": 10,
+        "shareOfNewRoles": 7,
+        "previousShare": 6.2,
+        "pointChange": 0.8
+      },
+      {
+        "skill": "ETL",
+        "roles": 25,
+        "companies": 20,
+        "shareOfNewRoles": 6.7,
+        "previousShare": 7.2,
+        "pointChange": -0.5
+      },
+      {
+        "skill": "Fine-tuning",
+        "roles": 24,
+        "companies": 12,
+        "shareOfNewRoles": 6.5,
+        "previousShare": 5.9,
+        "pointChange": 0.6
+      },
+      {
+        "skill": "Forward deployed",
+        "roles": 23,
+        "companies": 12,
+        "shareOfNewRoles": 6.2,
+        "previousShare": 4.6,
+        "pointChange": 1.6
+      },
+      {
+        "skill": "LangChain",
+        "roles": 23,
+        "companies": 12,
+        "shareOfNewRoles": 6.2,
+        "previousShare": 4.9,
+        "pointChange": 1.3
+      },
+      {
+        "skill": "Vector databases",
+        "roles": 21,
+        "companies": 5,
+        "shareOfNewRoles": 5.6,
+        "previousShare": 2.8,
+        "pointChange": 2.8
+      },
+      {
+        "skill": "C++",
+        "roles": 21,
+        "companies": 8,
+        "shareOfNewRoles": 5.6,
+        "previousShare": 9.8,
+        "pointChange": -4.2
+      },
+      {
+        "skill": "REST APIs",
+        "roles": 20,
+        "companies": 7,
+        "shareOfNewRoles": 5.4,
+        "previousShare": 5.4,
+        "pointChange": 0
+      }
+    ]
+  },
+  "titles": {
+    "momentum": [
+      {
+        "term": "ai engineer",
+        "roles": 24,
+        "companies": 8,
+        "shareOfNewRoles": 6.5,
+        "previousRoles": 5,
+        "pointChange": 5.2
+      },
+      {
+        "term": "enterprise",
+        "roles": 28,
+        "companies": 11,
+        "shareOfNewRoles": 7.5,
+        "previousRoles": 14,
+        "pointChange": 3.9
+      },
+      {
+        "term": "data",
+        "roles": 36,
+        "companies": 20,
+        "shareOfNewRoles": 9.7,
+        "previousRoles": 28,
+        "pointChange": 2.5
+      },
+      {
+        "term": "engineer",
+        "roles": 134,
+        "companies": 45,
+        "shareOfNewRoles": 36,
+        "previousRoles": 132,
+        "pointChange": 2.1
+      },
+      {
+        "term": "account",
+        "roles": 26,
+        "companies": 11,
+        "shareOfNewRoles": 7,
+        "previousRoles": 25,
+        "pointChange": 0.6
+      },
+      {
+        "term": "architect",
+        "roles": 21,
+        "companies": 9,
+        "shareOfNewRoles": 5.6,
+        "previousRoles": 22,
+        "pointChange": -0.1
+      },
+      {
+        "term": "product",
+        "roles": 31,
+        "companies": 18,
+        "shareOfNewRoles": 8.3,
+        "previousRoles": 33,
+        "pointChange": -0.2
+      },
+      {
+        "term": "manager",
+        "roles": 73,
+        "companies": 29,
+        "shareOfNewRoles": 19.6,
+        "previousRoles": 86,
+        "pointChange": -2.5
+      },
+      {
+        "term": "software",
+        "roles": 23,
+        "companies": 12,
+        "shareOfNewRoles": 6.2,
+        "previousRoles": 44,
+        "pointChange": -5.1
+      }
+    ]
+  },
+  "categoryChange": [
+    {
+      "category": "Strategy, Governance & Operations",
+      "newRoles": 47,
+      "previousNewRoles": 43,
+      "changePct": 9.3
+    },
+    {
+      "category": "AI & ML Engineering",
+      "newRoles": 161,
+      "previousNewRoles": 148,
+      "changePct": 8.8
+    },
+    {
+      "category": "AI Product & Design",
+      "newRoles": 37,
+      "previousNewRoles": 39,
+      "changePct": -5.1
+    },
+    {
+      "category": "Sales, GTM & Partnerships",
+      "newRoles": 92,
+      "previousNewRoles": 99,
+      "changePct": -7.1
+    },
+    {
+      "category": "Data Science & Research",
+      "newRoles": 20,
+      "previousNewRoles": 31,
+      "changePct": -35.5
+    }
+  ],
+  "excluded": {
+    "sourceDebutRolesInWindow": 1,
+    "massAddDays": [],
+    "massRemoveDays": []
+  },
+  "suppressed": [
+    "country (live): Belgium (n=33, companies=4)",
+    "country (live): Finland (n=31, companies=4)",
+    "country (live): Austria (n=28, companies=2)",
+    "country (live): Czechia (n=28, companies=3)",
+    "country (live): Hungary (n=28, companies=4)",
+    "country (live): Bulgaria (n=26, companies=2)",
+    "country (live): Norway (n=23, companies=1)",
+    "country (live): Greece (n=23, companies=1)",
+    "country (live): Croatia (n=23, companies=2)",
+    "country (live): Estonia (n=22, companies=1)",
+    "country (live): Slovakia (n=22, companies=1)",
+    "country (live): Slovenia (n=19, companies=1)",
+    "country (live): Lithuania (n=19, companies=1)",
+    "country (live): Latvia (n=17, companies=1)",
+    "country (live): Italy (n=10, companies=6)",
+    "country (live): Romania (n=8, companies=3)",
+    "country (live): EMEA (n=4, companies=2)",
+    "country (live): Worldwide (n=4, companies=2)",
+    "new by category: AI Marketing & Content (n=15, companies=11)",
+    "new by country: Denmark (n=30, companies=3)",
+    "new by country: Finland (n=27, companies=3)",
+    "new by country: Belgium (n=27, companies=3)",
+    "new by country: Austria (n=25, companies=3)",
+    "new by country: Czechia (n=22, companies=1)",
+    "new by country: Greece (n=21, companies=2)",
+    "new by country: Hungary (n=21, companies=1)",
+    "new by country: Bulgaria (n=20, companies=1)",
+    "new by country: Norway (n=19, companies=1)",
+    "new by country: Estonia (n=19, companies=1)",
+    "new by country: Croatia (n=19, companies=1)",
+    "new by country: Slovakia (n=19, companies=1)",
+    "new by country: Slovenia (n=18, companies=1)",
+    "new by country: Latvia (n=17, companies=1)",
+    "new by country: Lithuania (n=16, companies=1)",
+    "new by country: Switzerland (n=6, companies=4)",
+    "new by country: Europe (n=6, companies=5)",
+    "new by country: Romania (n=5, companies=3)",
+    "new by country: Italy (n=4, companies=4)",
+    "new by country: Worldwide (n=2, companies=2)",
+    "new by country: EMEA (n=1, companies=1)",
+    "days listed: AI Marketing & Content (n=17)"
+  ]
+}
